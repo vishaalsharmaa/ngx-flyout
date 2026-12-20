@@ -63,7 +63,7 @@ Read the guide, then open working examples, from a quick view to an edit form, e
 npm install ngx-flyout
 ```
 
-Requires Angular 19 or newer.
+Works with Angular 19, 20, 21 and 22.
 
 ## Usage
 
